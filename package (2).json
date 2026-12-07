@@ -1,0 +1,8 @@
+{
+  "name": "tana-academy-referral-bot",
+  "version": "1.0.0",
+  "main": "telegram.js",
+  "scripts": {
+    "start": "node telegram.js"
+  }
+}
